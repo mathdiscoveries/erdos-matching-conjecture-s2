@@ -893,9 +893,8 @@ def HasDisjointAvoiders {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) : Prop
   ∃ B ∈ F, ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ x.val) ∧ (∀ x ∈ C, j ≤ x.val)
 
 instance decidableHasDisjointAvoiders {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) :
-    Decidable (HasDisjointAvoiders j F) := by
-  unfold HasDisjointAvoiders
-  infer_instance
+    Decidable (HasDisjointAvoiders j F) :=
+  inferInstanceAs (Decidable (∃ B ∈ F, ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ x.val) ∧ (∀ x ∈ C, j ≤ x.val)))
 
 theorem hasDisjointAvoiders_anti {n : ℕ} {j₁ j₂ : ℕ} (h : j₁ ≤ j₂)
     {F : Finset (Finset (Fin n))} (h2 : HasDisjointAvoiders j₂ F) :

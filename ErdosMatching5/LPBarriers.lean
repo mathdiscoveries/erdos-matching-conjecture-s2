@@ -740,7 +740,7 @@ theorem starTwoFamily_card_diag_rat {r : ℕ} (hr : 1 ≤ r) :
 /-- Half-integral Raney–Star fractional weight `ŷ^(r) ∈ {0, 1/2, 1}` on `Fin (3r + 1)`:
 `1` if `0 ∈ E`, `0` if `E ∈ raneyZeroFamily r`, and `1/2` otherwise. -/
 def raneyStarWeight (r : ℕ) (E : Finset (Fin (3 * r + 1))) : ℚ :=
-  if (⟨0, by omega⟩ : Fin (3 * r + 1)) ∈ E then 1
+  if (⟨0, Nat.zero_lt_succ (3 * r)⟩ : Fin (3 * r + 1)) ∈ E then 1
   else if E ∈ raneyZeroFamily r then 0
   else (1 : ℚ) / 2
 

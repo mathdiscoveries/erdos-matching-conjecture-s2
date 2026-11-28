@@ -13,6 +13,7 @@ public import Mathlib.Data.Fintype.Fin
 public import Mathlib.Data.Fintype.Powerset
 public import Mathlib.Data.Nat.Choose.Basic
 public import Mathlib.Data.Rat.Defs
+public import Mathlib.Algebra.Order.Field.Rat
 
 /-!
 # Erdős Matching Conjecture, `s = 2` (Erdős Problem #1020) — Challenge Statements
@@ -85,7 +86,7 @@ def HasDisjointAvoiders {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) : Prop
 
 instance decidableHasDisjointAvoiders {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) :
     Decidable (HasDisjointAvoiders j F) :=
-  Fintype.decidableExistsFintype
+  inferInstanceAs (Decidable (∃ B ∈ F, ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ x.val) ∧ (∀ x ∈ C, j ≤ x.val)))
 
 /-- Largest `j < r` with two disjoint `[j]`-avoiders in `F`, or `-1` if none exists. -/
 def jInvariant {n : ℕ} (r : ℕ) (F : Finset (Finset (Fin n))) : ℤ :=
