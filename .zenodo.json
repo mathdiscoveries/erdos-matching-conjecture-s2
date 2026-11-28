@@ -1,0 +1,34 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Erdős Matching Conjecture, s = 2 (Erdős #1020): Unconditional D(5) = 2,366, All-r Bounds, and a Conjecture H Refutation",
+  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of all 14 of 14 main results (11 of 11 abstract claims, 334 audited public declarations in ErdosMatching5.VerifyDraft4, 16 compared theorems in Palomar Comparator, zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only, zero external SAT/DRAT certificates): settles the s = 2 Erdős Matching Conjecture unconditionally for all 1 <= r <= 5 and n >= 3r - 1 (including D(4) = 385, D(5) = 2,366, m(n, 5, 2) for all n >= 14, and complete 2-star uniqueness for r = 2, 3, 5) via 13 rfl-checked scaled integer LP dual certificates on a depth-4 radix-8 tree and an all-r cover-3 odd-cycle bound; plus all-r Katona-cycle, Hilton-Milner, and slice bounds, Conjecture H refutations for r >= 6 and r >= 8, and Raney-star and linear-ramp LP barriers. AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "combinatorics",
+    "hypergraphs",
+    "Erdos matching conjecture"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/erdos-matching-conjecture-s2",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1205.6847",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+}

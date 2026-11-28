@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ErdosMatching5.Diag4Cert.diagHolds_4_unconditional",
+    "ErdosMatching5.UnconditionalR5.diagHolds_5_unconditional",
+    "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional",
+    "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional",
+    "ErdosMatching5.erdos_1020_r5_s2_n15",
+    "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional",
+    "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2",
+    "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3",
+    "ErdosMatching5.theorem_K_unshifted",
+    "ErdosMatching5.as6_hilton_milner_gap",
+    "ErdosMatching5.hiltonMilnerTwo_diag_gt_hybridH1",
+    "ErdosMatching5.refutation_conjecture_H_ge_8",
+    "ErdosMatching5.refutation_conjecture_H_j1_ge_6",
+    "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo",
+    "ErdosMatching5.raneyStarWeight_gt_starTwo",
+    "ErdosMatching5.linearRampWeight_gt_starTwo"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

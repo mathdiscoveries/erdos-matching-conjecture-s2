@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Erdős Matching Conjecture, s = 2 (Erdős #1020): Unconditional D(5) = 2,366, All-r Bounds, and a Conjecture H Refutation"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v1.0.0"
+date-released: "2026-11-28"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/erdos-matching-conjecture-s2"
+url: "https://mathdiscoveries.org/results/erdos-matching-conjecture-s2"

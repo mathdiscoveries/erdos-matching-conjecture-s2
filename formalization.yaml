@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdos Matching Conjecture, s = 2 (Erdos #1020): Unconditional D(5) = 2,366, All-r Bounds, and a Conjecture H Refutation"
+  description: >-
+    Unconditional pure-kernel Lean 4.35 + Mathlib formalization proving all 14 of 14 main results
+    (11 of 11 abstract claims, 334 axiom-audited declarations in ErdosMatching5.VerifyDraft4,
+    16 compared theorems in Palomar Comparator, zero sorry, zero native_decide, standard axioms
+    propext, Classical.choice, and Quot.sound only, zero external SAT/DRAT certificates): settles
+    the s = 2 Erdos Matching Conjecture unconditionally for 1 <= r <= 5 and all n >= 3r - 1
+    (including D(4) = 385, D(5) = 2,366, m(n, 5, 2) for all n >= 14, and unshifted complete 2-star
+    uniqueness for r = 2, 3, 5) via 13 rfl-checked scaled integer LP dual certificates on a depth-4
+    radix-8 tree and an all-r cover-3 odd-cycle theorem, plus all-r Katona-cycle, Hilton-Milner,
+    and slice bounds, Conjecture H refutations (r >= 6 and r >= 8), and Raney-star and linear-ramp
+    LP barriers. AI research agents built and directed by Tyler B. Hughes generated and checked
+    this work. No human mathematician has yet refereed the proof.
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D05", "05C65", "05C70", "68V20"]
+
+sources:
+  - title: "Erdos Matching Conjecture, s = 2 (Erdos #1020): Unconditional D(5) = 2,366, All-r Bounds, and a Conjecture H Refutation"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/erdos-matching-conjecture-s2"
+    type: paper
+    location: "https://mathdiscoveries.org/results/erdos-matching-conjecture-s2"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      The companion Draft 4 preprint. All 14 of 14 main results (11 of 11 abstract claims) are
+      proved unconditionally in pure-kernel Lean 4 (334 audited declarations; 16 headline theorems
+      compared in Challenge.lean / Solution.lean) with zero external certificates. AI research
+      agents built and directed by Tyler B. Hughes generated and checked this work. No human
+      mathematician has yet refereed the proof.
+  - title: "A problem on independent r-tuples"
+    authors:
+      - "Pál Erdős"
+    id: "https://users.renyi.hu/~p_erdos/1965-01.pdf"
+    type: paper
+    location: "Ann. Univ. Sci. Budapest. Eötvös Sect. Math. 8 (1965), 93-96"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Original formulation of the Erdos Matching Conjecture."
+  - title: "On the maximum number of edges in a hypergraph with given matching number"
+    authors:
+      - "Peter Frankl"
+    id: "https://arxiv.org/abs/1205.6847"
+    type: paper
+    location: "Discrete Applied Mathematics 216 (2017), 562-581 (arXiv:1205.6847)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv:1205.6847). Link reduction to diagonal bounds D(r) and proof for r = 3."
+  - title: "Improved bounds for Erdős' matching conjecture"
+    authors:
+      - "Peter Frankl"
+    id: "https://users.renyi.hu/~pfrankl/j103.pdf"
+    type: paper
+    location: "Journal of Combinatorial Theory, Series A 120 (2013), 1068-1072"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Large-n threshold n >= (2s + 1)r - s (giving n >= 23 for r = 5, s = 2)."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    All 16 compared theorems in comparator.json and all 334 public declarations in
+    ErdosMatching5.VerifyDraft4 compile cleanly under leanprover/lean4:v4.35.0 with Mathlib,
+    zero sorry, zero native_decide, zero external certificates, and only standard axioms
+    [propext, Classical.choice, Quot.sound]. sorry_count does not count the sorry bodies
+    of the statements in Challenge.lean, which Solution.lean proves.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization, and independent cross-family agents audited statement fidelity and the companion manuscript."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization."
+  spend_usd: "not tracked"
+  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Vertices are indexed 0-based via Fin n (corresponding to [n] = {1, ..., n}). All 14 main results match their companion Draft 4 paper statements exactly under independent cross-family statement-fidelity audit."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: >-
+    All 14 main results passed independent cross-family statement-fidelity audits (exact) and
+    axiom verification in ErdosMatching5/VerifyDraft4.lean (334/334 declarations). No human
+    mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "ErdosMatching5"
+  statements:
+    - source: "Unconditional diagonal bound D(4) = 385"
+      lean: "ErdosMatching5.Diag4Cert.diagHolds_4_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Pure-kernel D(4) = 385 via rfl-checked scaled LP dual certificate dualCertR4J2."
+    - source: "Unconditional diagonal bound D(5) = 2,366"
+      lean: "ErdosMatching5.UnconditionalR5.diagHolds_5_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Pure-kernel D(5) = 2,366 via 11 rfl-checked scaled LP dual certificates."
+    - source: "Theorem 1 (r = 5 for all n >= 14, unconditional)"
+      lean: "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Exact m(n, 5, 2) = max{2002, C(n, 5) - C(n - 2, 5)} for every n >= 14."
+    - source: "Theorem 2 (Unshifted 2-star uniqueness for r = 5, n >= 16, unconditional)"
+      lean: "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional"
+      module: "Solution"
+      status: proved
+      note: "For n >= 16, extremal 5-uniform families with no 3-matching are exactly complete 2-stars."
+    - source: "Theorem 3 (r = 5, n = 15)"
+      lean: "ErdosMatching5.erdos_1020_r5_s2_n15"
+      module: "Solution"
+      status: proved
+      note: "Exact m(15, 5, 2) = 2,002."
+    - source: "Theorem 4 (1 <= r <= 5, all n >= 3r - 1, unconditional)"
+      lean: "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Upper bound m(n, r, 2) <= max{C(3r - 1, r), C(n, r) - C(n - 2, r)} for all 1 <= r <= 5 and n >= 3r - 1."
+    - source: "Theorem 5 (Unshifted 2-star uniqueness for r = 2, n >= 7)"
+      lean: "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2"
+      module: "Solution"
+      status: proved
+      note: "Complete 2-star uniqueness for r = 2 and n >= 7."
+    - source: "Theorem 6 (Unshifted 2-star uniqueness for r = 3, n >= 10)"
+      lean: "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3"
+      module: "Solution"
+      status: proved
+      note: "Complete 2-star uniqueness for r = 3 and n >= 10."
+    - source: "Theorem 7 (Katona-cycle bound)"
+      lean: "ErdosMatching5.theorem_K_unshifted"
+      module: "Solution"
+      status: proved
+      note: "Unshifted Katona-cycle bound on [3r + 1] for r >= 2."
+    - source: "Theorem 8 (Hilton-Milner gap)"
+      lean: "ErdosMatching5.as6_hilton_milner_gap"
+      module: "Solution"
+      status: proved
+      note: "Unshifted Hilton-Milner gap on [3r + 1] for r >= 2."
+    - source: "Theorem 9 (Hilton-Milner separation)"
+      lean: "ErdosMatching5.hiltonMilnerTwo_diag_gt_hybridH1"
+      module: "Solution"
+      status: proved
+      note: "|H_{r, 1}| < |H^(r)(3r + 1, 2; p, q, E_0)| for r >= 4."
+    - source: "Theorem 10 (Conjecture H fails at j = 2, r >= 8)"
+      lean: "ErdosMatching5.refutation_conjecture_H_ge_8"
+      module: "Solution"
+      status: proved
+      note: "Shifted counterexample family H_{r, 2} beats A_3(3r + 1, r) for all r >= 8."
+    - source: "Theorem 11 (Conjecture H fails at j = 1, r >= 6)"
+      lean: "ErdosMatching5.refutation_conjecture_H_j1_ge_6"
+      module: "Solution"
+      status: proved
+      note: "Shifted counterexample family H_{r, 1} beats A_2(3r + 1, r) for all r >= 6."
+    - source: "Theorem 12 (Slice bound, r >= 5)"
+      lean: "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo"
+      module: "Solution"
+      status: proved
+      note: "For shifted families on [3r + 1] with J_r >= r - 2 (r >= 5), |F| < |A_1|."
+    - source: "Theorem 13 (Raney-star LP barrier, r >= 4)"
+      lean: "ErdosMatching5.raneyStarWeight_gt_starTwo"
+      module: "Solution"
+      status: proved
+      note: "Raney-star fractional weight total exceeds |A_1(3r + 1, r)| for all r >= 4."
+    - source: "Theorem 14 (Linear-ramp LP barrier, r >= 7)"
+      lean: "ErdosMatching5.linearRampWeight_gt_starTwo"
+      module: "Solution"
+      status: proved
+      note: "Linear-ramp fractional weight total exceeds |A_1(3r + 1, r)| for all r >= 7."
+
+acknowledgements: "Built on Lean 4 and Mathlib."
