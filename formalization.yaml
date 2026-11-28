@@ -13,8 +13,10 @@ project:
     uniqueness for r = 2, 3, 5) via 13 rfl-checked scaled integer LP dual certificates on a depth-4
     radix-8 tree and an all-r cover-3 odd-cycle theorem, plus all-r Katona-cycle, Hilton-Milner,
     and slice bounds, Conjecture H refutations (r >= 6 and r >= 8), and Raney-star and linear-ramp
-    LP barriers. AI research agents built and directed by Tyler B. Hughes generated and checked
-    this work. No human mathematician has yet refereed the proof.
+    LP barriers. Preprint, interactive proof blueprint, and verification archive:
+    https://mathdiscoveries.org/results/erdos-matching-conjecture-s2 . AI research agents built
+    and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet
+    refereed the proof.
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
