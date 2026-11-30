@@ -13,10 +13,8 @@ project:
     uniqueness for r = 2, 3, 5) via 13 rfl-checked scaled integer LP dual certificates on a depth-4
     radix-8 tree and an all-r cover-3 odd-cycle theorem, plus all-r Katona-cycle, Hilton-Milner,
     and slice bounds, Conjecture H refutations (r >= 6 and r >= 8), and Raney-star and linear-ramp
-    LP barriers. Preprint, interactive proof blueprint, and verification archive:
-    https://mathdiscoveries.org/results/erdos-matching-conjecture-s2 . AI research agents built
-    and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet
-    refereed the proof.
+    LP barriers. No human mathematician has yet refereed the proof. Preprint, interactive proof
+    blueprint, and verification archive: https://mathdiscoveries.org/results/erdos-matching-conjecture-s2.
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -37,7 +35,7 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion Draft 4 preprint. All 14 of 14 main results (11 of 11 abstract claims) are
+      The companion version 4 preprint. All 14 of 14 main results (11 of 11 abstract claims) are
       proved unconditionally in pure-kernel Lean 4 (334 audited declarations; 16 headline theorems
       compared in Challenge.lean / Solution.lean) with zero external certificates. AI research
       agents built and directed by Tyler B. Hughes generated and checked this work. No human
@@ -95,10 +93,10 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "Vertices are indexed 0-based via Fin n (corresponding to [n] = {1, ..., n}). All 14 main results match their companion Draft 4 paper statements exactly under independent cross-family statement-fidelity audit."
+  divergences: "Vertices are indexed 0-based via Fin n (corresponding to [n] = {1, ..., n}). All 14 main results match their companion version 4 paper statements exactly under independent cross-family statement-fidelity audit."
 
 review:
   status: agent-reviewed
