@@ -22,3 +22,9 @@ lake env lean ErdosMatching5/VerifyDraft4.lean
 ```
 
 All 334 declarations in `ErdosMatching5/VerifyDraft4.lean` depend exclusively on subsets of `[propext, Classical.choice, Quot.sound]`.
+
+## Prior Work and Antecedents
+
+- **Pál Erdős**, *"A problem on independent r-tuples"* (`https://users.renyi.hu/~p_erdos/1965-01.pdf`) — Original formulation of the Erdos Matching Conjecture.
+- **Peter Frankl**, *"On the maximum number of edges in a hypergraph with given matching number"* (`https://arxiv.org/abs/1205.6847`) — Read in full (arXiv:1205.6847). Link reduction to diagonal bounds D(r) and proof for r = 3.
+- **Peter Frankl**, *"Improved bounds for Erdős' matching conjecture"* (`https://users.renyi.hu/~pfrankl/j103.pdf`) — Read in full. Large-n threshold n >= (2s + 1)r - s (giving n >= 23 for r = 5, s = 2).
