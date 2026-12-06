@@ -1,3 +1,7 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import ErdosMatching5.UnshiftedUniqueness
@@ -25,7 +29,7 @@ Erdős 1976, pp. 25–26; Frankl & Kupavskii 2019, Eq. (9)):
    matching Bollobás–Daykin–Erdős (1976) and Frankl–Kupavskii (2019, Eq. (9)) with `n - r - 2`
    (NOT `n - r - 1`), and attaining exact equality in `as6_single_avoider_hilton_milner` on the
    pivotal diagonal `n = 3r + 1` (`hiltonMilnerTwo_diag_card`).
-3. **Exact Catalan Separation Over Pod 5's `hybridH r 1` (`hiltonMilnerTwo_diag_sub_hybridH1`):**
+3. **Exact Catalan Separation Over the Hybrid Family `hybridH r 1` (`hiltonMilnerTwo_diag_sub_hybridH1`):**
    Proves the exact all-`r` identity
    `r * |H^(r)(3r + 1, 2)| + r^2 = r * |hybridH r 1| + C(2r - 2, r - 1)`
    (i.e. `|H^(r)(3r + 1, 2)| - |H_{r, 1}| = C_{r - 1} - r`, the `(r - 1)`-th Catalan number
@@ -321,7 +325,7 @@ theorem hiltonMilnerTwo_not_covered_by_two {n r : ℕ} (hr : 2 ≤ r) (hn : r + 
       exact ⟨E, mem_hiltonMilnerTwo_iff.2 ⟨hEcard, Or.inr (Or.inl ⟨Finset.mem_insert_self q _, hnd⟩)⟩,
         hnotE u (huv_sub u (Or.inl rfl)), hnotE v (huv_sub v (Or.inr rfl))⟩
 
-/-- **Exact All-`r` Catalan Separation Between `H^(r)(3r + 1, 2)` and Pod 5's `hybridH r 1`:**
+/-- **Exact All-`r` Catalan Separation Between `H^(r)(3r + 1, 2)` and the Hybrid Family `hybridH r 1`:**
 `r * |H^(r)(3r + 1, 2)| + r^2 = r * |hybridH r 1| + C(2r - 2, r - 1)`,
 i.e., `|H^(r)(3r + 1, 2)| - |H_{r, 1}| = C_{r - 1} - r` where `C_{r - 1} = C(2r - 2, r - 1) / r`
 is the `(r - 1)`-th Catalan number. -/

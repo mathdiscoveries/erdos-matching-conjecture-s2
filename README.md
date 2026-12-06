@@ -3,7 +3,7 @@
 Unconditional pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of **all 14 of 14 main results** (**11 of 11** abstract claims, **334** axiom-audited public declarations in `ErdosMatching5.VerifyDraft4`, **16** compared theorems in Palomar Comparator, `0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only, **zero external SAT/DRAT certificates**).
 
 - **Companion result page and Draft 4 preprint:** https://mathdiscoveries.org/results/erdos-matching-conjecture-s2
-- **Author:** Tyler B. Hughes (AI research agents built and directed by Tyler B. Hughes generated and checked this work).
+- **Author:** Tyler B. Hughes. AI systems generated and checked this work.
 - **Review status:** Unrefereed. No human mathematician has yet refereed the proof.
 
 ## Main formalized results (`Challenge.lean` / `Solution.lean`, 16 compared theorems)

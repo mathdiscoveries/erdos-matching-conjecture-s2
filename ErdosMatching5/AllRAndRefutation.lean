@@ -1,3 +1,7 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import ErdosMatching5.ShiftingAndReduction
@@ -7,11 +11,10 @@ public import Mathlib.Data.Fintype.Perm
 import Mathlib.Tactic
 
 /-!
-# Pod 5 (`emc-s2-all-r`) & Shadow `AS6` All-`r` Theorems (`J(F) ≥ 2`, Gale–Hall, Refutation of `Conjecture H`, `Theorem K`, & `J ≥ r - 2`)
+# All-`r` Structural Theorems (`J(F) ≥ 2`, Gale–Hall, Refutation of `Conjecture H`, `Theorem K`, & `J ≥ r - 2`)
 
-Formalizes the 100% unconditional all-`r` structural theorems of Pod 5
-(`docs/audacious/emc-s2-all-r/theoretician/m1-report.md`) and Shadow `AS6`
-(`docs/audacious/shadow/as6-emc-j2-and-unshifted/report.md`):
+Formalizes the unconditional all-`r` structural theorems of the companion paper
+(https://mathdiscoveries.org/results/erdos-matching-conjecture-s2):
 
 1. **Gale Order (`GaleLe`), Prefix Counts (`prefixCount`), & Shifted ↔ Gale-Downset Equivalence:**
    - `galeLe_iff_prefixCount` and `isShifted_iff_gale_downward`.

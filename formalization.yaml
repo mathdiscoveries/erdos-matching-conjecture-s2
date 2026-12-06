@@ -37,8 +37,7 @@ sources:
     note: >-
       The companion version 4 preprint. All 14 of 14 main results (11 of 11 abstract claims) are
       proved unconditionally in pure-kernel Lean 4 (334 audited declarations; 16 headline theorems
-      compared in Challenge.lean / Solution.lean) with zero external certificates. AI research
-      agents built and directed by Tyler B. Hughes generated and checked this work. No human
+      compared in Challenge.lean / Solution.lean) with zero external certificates. AI systems generated and checked this work. No human
       mathematician has yet refereed the proof.
   - title: "A problem on independent r-tuples"
     authors:
@@ -54,7 +53,7 @@ sources:
       - "Peter Frankl"
     id: "https://arxiv.org/abs/1205.6847"
     type: paper
-    location: "Discrete Applied Mathematics 216 (2017), 562-581 (arXiv:1205.6847)"
+    location: "arXiv:1205.6847 (2012); Discrete Applied Mathematics 216 (2017), 562-581"
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full (arXiv:1205.6847). Link reduction to diagonal bounds D(r) and proof for r = 3."
@@ -85,27 +84,23 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization, and independent cross-family agents audited statement fidelity and the companion manuscript."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, Verify.lean) and Palomar Comparator; individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Statement-first pure-kernel formalization."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel and Palomar Comparator."
   spend_usd: "not tracked"
-  notes: "No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) and Palomar Comparator performed mechanical proof checking. Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "Vertices are indexed 0-based via Fin n (corresponding to [n] = {1, ..., n}). All 14 main results match their companion version 4 paper statements exactly under independent cross-family statement-fidelity audit."
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
-  notes: >-
-    All 14 main results passed independent cross-family statement-fidelity audits (exact) and
-    axiom verification in ErdosMatching5/VerifyDraft4.lean (334/334 declarations). No human
-    mathematician has yet refereed the proof.
+  status: unchecked
+  reviewers: []
+  notes: "Checked via ErdosMatching5/VerifyDraft4.lean (334/334 declarations, zero sorry, zero native_decide, standard axioms only). No separate automated or human review record is pinned in this repository beyond mechanical Lean verification. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "ErdosMatching5"

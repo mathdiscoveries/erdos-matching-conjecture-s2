@@ -1,3 +1,7 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import ErdosMatching5.AllRAndRefutation
@@ -1761,7 +1765,7 @@ theorem linearRampWeight_gt_starTwo_7 :
   linarith
 
 /-- **Universal Parity-Free Linear-Ramp Cone-LP Barrier (`AS6` Theorem 3.2, ALL `r ≥ 7`):**
-For EVERY `r ≥ 7` without parity gaps (closing `r = 7, 8, 10` of Pod 5 Theorem 4B), the
+For EVERY `r ≥ 7` without parity gaps (closing the cases `r = 7, 8, 10` left open by the half-integral barrier), the
 `J(F) ≥ 2` cone-LP feasible witness `linearRampWeight r` strictly exceeds `|A_1(3r + 1, r)|`. -/
 theorem linearRampWeight_gt_starTwo {r : ℕ} (hr : 7 ≤ r) :
     ((starTwoFamily (3 * r + 1) r).card : ℚ) <
