@@ -66,6 +66,17 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full. Large-n threshold n >= (2s + 1)r - s (giving n >= 23 for r = 5, s = 2)."
+  - title: "The Erdős matching conjecture for 4-uniform hypergraphs"
+    authors:
+      - "J. Hou"
+      - "C. Hu"
+      - "X. Liu"
+    id: "https://arxiv.org/abs/2605.26060"
+    type: paper
+    location: "https://arxiv.org/abs/2605.26060"
+    relationship: background
+    author_endorsement: n/a
+    note: "Hou, Hu, and Liu (2026, arXiv:2605.26060) settle the Erdős matching conjecture for 4-uniform hypergraphs for s >= 6004 (cited in ErdosMatching5/SATCert5.lean as a prior r = 4 benchmark)."
 
 related_formalizations: []
 

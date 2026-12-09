@@ -25,6 +25,7 @@ All 334 declarations in `ErdosMatching5/VerifyDraft4.lean` depend exclusively on
 
 ## Prior Work and Antecedents
 
-- **Pál Erdős**, *"A problem on independent r-tuples"* (`https://users.renyi.hu/~p_erdos/1965-01.pdf`) — Original formulation of the Erdos Matching Conjecture.
-- **Peter Frankl**, *"On the maximum number of edges in a hypergraph with given matching number"* (`https://arxiv.org/abs/1205.6847`) — Read in full (arXiv:1205.6847). Link reduction to diagonal bounds D(r) and proof for r = 3.
-- **Peter Frankl**, *"Improved bounds for Erdős' matching conjecture"* (`https://users.renyi.hu/~pfrankl/j103.pdf`) — Read in full. Large-n threshold n >= (2s + 1)r - s (giving n >= 23 for r = 5, s = 2).
+- **Pál Erdős**, *"A problem on independent r-tuples"* ([https://users.renyi.hu/~p_erdos/1965-01.pdf](https://users.renyi.hu/~p_erdos/1965-01.pdf)) — Original formulation of the Erdos Matching Conjecture.
+- **Peter Frankl**, *"On the maximum number of edges in a hypergraph with given matching number"* ([arXiv:1205.6847](https://arxiv.org/abs/1205.6847)) — Read in full (arXiv:1205.6847). Link reduction to diagonal bounds D(r) and proof for r = 3.
+- **Peter Frankl**, *"Improved bounds for Erdős' matching conjecture"* ([https://users.renyi.hu/~pfrankl/j103.pdf](https://users.renyi.hu/~pfrankl/j103.pdf)) — Read in full. Large-n threshold n >= (2s + 1)r - s (giving n >= 23 for r = 5, s = 2).
+- **J. Hou, C. Hu, X. Liu**, *"The Erdős matching conjecture for 4-uniform hypergraphs"* ([arXiv:2605.26060](https://arxiv.org/abs/2605.26060)) — Hou, Hu, and Liu (2026, arXiv:2605.26060) settle the Erdős matching conjecture for 4-uniform hypergraphs for s >= 6004 (cited in ErdosMatching5/SATCert5.lean as a prior r = 4 benchmark).
