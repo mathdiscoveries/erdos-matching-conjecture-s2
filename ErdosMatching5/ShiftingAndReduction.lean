@@ -37,7 +37,7 @@ Formalizes the unconditional structural backbone of the `s = 2` Erdős Matching 
    - Unconditional proof for all `r ≥ 1` via double-counting disjoint `r`-subset pairs on `Fin (3r)`
      and the exact binomial identity `2 * C(3r, r) = 3 * C(3r - 1, r)`.
 4. **Pivotal Diagonal Reduction (`DiagHolds`, `diagonal_implies_all_n`):**
-   - Frankl's link induction (Prop. 5.2 / `R19-1` reduction): if `DiagHolds j` holds for all
+   - Frankl's link induction (Prop. 5.2 diagonal reduction): if `DiagHolds j` holds for all
      `1 ≤ j ≤ K`, then the `s = 2` Erdős Matching Conjecture holds for every `1 ≤ r ≤ K` and
      every `n ≥ 3r - 1`.
 5. **Weighted `[3r]`-Board Reduction & Unconditional `DiagHolds 1`, `DiagHolds 2`, `DiagHolds 3`:**
@@ -1207,7 +1207,7 @@ theorem shifted_link_decomposition {r m : ℕ} (hr : 2 ≤ r) (hm : 3 * r - 1 �
   refine ⟨F₀, F₁, hU₀, hN₀, hU₁, hN₁, ?_⟩
   omega
 
-/-- **Pivotal Diagonal Reduction (`R19-1` / Frankl Prop. 5.2):**
+/-- **Pivotal Diagonal Reduction (Frankl Prop. 5.2):**
 If `DiagHolds j` holds for all `1 ≤ j ≤ K`, then for EVERY `1 ≤ r ≤ K` and EVERY `n ≥ 3r - 1`,
 every `r`-uniform `NoThreeMatching` family `F` on `Fin n` satisfies
 `F.card ≤ max (Nat.choose (3 * r - 1) r) (Nat.choose n r - Nat.choose (n - 2) r)`. -/

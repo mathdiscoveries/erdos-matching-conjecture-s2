@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "kind": "fidelity-packet",
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ErdosMatching5.Diag4Cert.diagHolds_4_unconditional",
+      "statement": "ErdosMatching5.DiagHolds 4",
+      "statement_sha256": "56586e6b1411c07ea49a00b26e33eee7f75dfd20b3554e4e46c1a187b6886fdd"
+    },
+    {
+      "name": "ErdosMatching5.UnconditionalR5.diagHolds_5_unconditional",
+      "statement": "ErdosMatching5.DiagHolds 5",
+      "statement_sha256": "d338efadafb2bf12b0588cee2e24389fcb20a514ecb67f05322203fcb6d86d36"
+    },
+    {
+      "name": "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional",
+      "statement": "∀ {n : ℕ}, 14 ≤ n → (∀ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform 5 F → ErdosMatching5.NoThreeMatching F → F.card ≤ max 2002 (n.choose 5 - (n - 2).choose 5)) ∧ ∃ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform 5 F ∧ ErdosMatching5.NoThreeMatching F ∧ F.card = max 2002 (n.choose 5 - (n - 2).choose 5)",
+      "statement_sha256": "20649126c80cea8cdce9b28ee79f6cdb908c1c1b0a7cbf5a21d9e11abb824814"
+    },
+    {
+      "name": "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional",
+      "statement": "∀ {r n : ℕ}, 1 ≤ r → r ≤ 5 → 3 * r - 1 ≤ n → ∀ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform r F → ErdosMatching5.NoThreeMatching F → F.card ≤ max ((3 * r - 1).choose r) (n.choose r - (n - 2).choose r)",
+      "statement_sha256": "4cdff85e7dcb18d3e2d6f06062f413fe85417990d0cc729e76524de330bcadd1"
+    },
+    {
+      "name": "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional",
+      "statement": "∀ {n : ℕ}, 16 ≤ n → ∀ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform 5 F → ErdosMatching5.NoThreeMatching F → (F.card = n.choose 5 - (n - 2).choose 5 ↔ ErdosMatching5.IsStarTwo n 5 F)",
+      "statement_sha256": "b38da4852b619116ac31b2fbd174776472a7e50582c332fb445aced7b9b7e25d"
+    },
+    {
+      "name": "ErdosMatching5.as6_hilton_milner_gap",
+      "statement": "∀ {r : ℕ}, 2 ≤ r → ∀ (F : Finset (Finset (Fin (3 * r + 1)))), ErdosMatching5.IsUniform r F → ErdosMatching5.NoThreeMatching F → ∀ (p q : Fin (3 * r + 1)), p ≠ q → {E ∈ F | p ∉ E ∧ q ∉ E}.Nonempty → F.card + (2 * r - 1).choose (r - 1) ≤ (ErdosMatching5.starTwoFamily (3 * r + 1) r).card + {E ∈ F | p ∉ E ∧ q ∉ E}.card",
+      "statement_sha256": "8dd316480153e41a2cb5dfc4e546d398cdd9aca757629259ddd229d568473f9d"
+    },
+    {
+      "name": "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo",
+      "statement": "∀ {r : ℕ}, 5 ≤ r → ∀ (F : Finset (Finset (Fin (3 * r + 1)))), ErdosMatching5.IsShifted F → ErdosMatching5.IsUniform r F → ErdosMatching5.NoThreeMatching F → ErdosMatching5.HasDisjointAvoiders (r - 2) F → F.card < (ErdosMatching5.starTwoFamily (3 * r + 1) r).card",
+      "statement_sha256": "d79c148ddc5ca9d8574d4c666ea0723a1a5f2c427e31674ecc50a2c45b439f6b"
+    },
+    {
+      "name": "ErdosMatching5.erdos_1020_r5_s2_n15",
+      "statement": "(∀ (F : Finset (Finset (Fin 15))), ErdosMatching5.IsUniform 5 F → ErdosMatching5.NoThreeMatching F → F.card ≤ 2002) ∧ ∃ (F : Finset (Finset (Fin 15))), ErdosMatching5.IsUniform 5 F ∧ ErdosMatching5.NoThreeMatching F ∧ F.card = 2002",
+      "statement_sha256": "8d50eaa057605c5f147b71bdf8ae61287910a2235122eb924336938ce681a533"
+    },
+    {
+      "name": "ErdosMatching5.hiltonMilnerTwo_diag_gt_hybridH1",
+      "statement": "∀ {r : ℕ}, 4 ≤ r → ∀ {p q : Fin (3 * r + 1)}, p ≠ q → ∀ {E₀ : Finset (Fin (3 * r + 1))}, E₀.card = r → p ∉ E₀ → q ∉ E₀ → (ErdosMatching5.hybridH r 1).card < (ErdosMatching5.hiltonMilnerTwo (3 * r + 1) r p q E₀).card",
+      "statement_sha256": "2b4bf5b53bea880fc6bf1ac1d48b2a11a9f026050ddcabd26625fa9d9318c573"
+    },
+    {
+      "name": "ErdosMatching5.linearRampWeight_gt_starTwo",
+      "statement": "∀ {r : ℕ}, 7 ≤ r → ↑(ErdosMatching5.starTwoFamily (3 * r + 1) r).card < ∑ E ∈ Finset.powersetCard r Finset.univ, ErdosMatching5.linearRampWeight r E",
+      "statement_sha256": "eb3c40c283351b584cfe7aedd1c73e74548cb11e76df51e023269b3110f2b640",
+      "statement_typed": "∀ {r : ℕ}, 7 ≤ r → (↑(ErdosMatching5.starTwoFamily (3 * r + 1) r).card : ℚ) < ∑ E ∈ Finset.powersetCard r Finset.univ, ErdosMatching5.linearRampWeight r E",
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ]
+    },
+    {
+      "name": "ErdosMatching5.raneyStarWeight_gt_starTwo",
+      "statement": "∀ {r : ℕ}, 4 ≤ r → ↑(ErdosMatching5.starTwoFamily (3 * r + 1) r).card < ∑ E ∈ Finset.powersetCard r Finset.univ, ErdosMatching5.raneyStarWeight r E",
+      "statement_sha256": "3ccb4ccf661f37d8038017c907c9b4937abc9934e8a501b1ef42c1acf60cc1fd",
+      "statement_typed": "∀ {r : ℕ}, 4 ≤ r → (↑(ErdosMatching5.starTwoFamily (3 * r + 1) r).card : ℚ) < ∑ E ∈ Finset.powersetCard r Finset.univ, ErdosMatching5.raneyStarWeight r E",
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ]
+    },
+    {
+      "name": "ErdosMatching5.refutation_conjecture_H_ge_8",
+      "statement": "∀ {r : ℕ}, 8 ≤ r → ErdosMatching5.IsShifted (ErdosMatching5.hybridH r 2) ∧ ErdosMatching5.IsUniform r (ErdosMatching5.hybridH r 2) ∧ ErdosMatching5.NoThreeMatching (ErdosMatching5.hybridH r 2) ∧ ErdosMatching5.jInvariant r (ErdosMatching5.hybridH r 2) = 2 ∧ (ErdosMatching5.franklA (3 * r + 1) r 3).card < (ErdosMatching5.hybridH r 2).card ∧ (ErdosMatching5.hybridH r 2).card < (ErdosMatching5.franklA (3 * r + 1) r 2).card ∧ (ErdosMatching5.hybridH r 2).card < (ErdosMatching5.starTwoFamily (3 * r + 1) r).card",
+      "statement_sha256": "01b399257989bf0616cc3624f779b71bc5a72a76f4124eb53efe9cc207c87bc3"
+    },
+    {
+      "name": "ErdosMatching5.refutation_conjecture_H_j1_ge_6",
+      "statement": "∀ {r : ℕ}, 6 ≤ r → ErdosMatching5.IsShifted (ErdosMatching5.hybridH r 1) ∧ ErdosMatching5.IsUniform r (ErdosMatching5.hybridH r 1) ∧ ErdosMatching5.NoThreeMatching (ErdosMatching5.hybridH r 1) ∧ ErdosMatching5.jInvariant r (ErdosMatching5.hybridH r 1) = 1 ∧ (ErdosMatching5.franklA (3 * r + 1) r 2).card < (ErdosMatching5.hybridH r 1).card ∧ (ErdosMatching5.hybridH r 1).card < (ErdosMatching5.starTwoFamily (3 * r + 1) r).card",
+      "statement_sha256": "5a37d88be1e890f0f52eba0f92ff91add8f1f1bc733218d1014432ee0644870b"
+    },
+    {
+      "name": "ErdosMatching5.theorem_K_unshifted",
+      "statement": "∀ {r : ℕ}, 2 ≤ r → ∀ (F : Finset (Finset (Fin (3 * r + 1)))), ErdosMatching5.IsUniform r F → ErdosMatching5.NoThreeMatching F → ∀ (p q : Fin (3 * r + 1)), p ≠ q → (∀ E₁ ∈ F, ∀ E₂ ∈ F, p ∉ E₁ → q ∉ E₁ → p ∉ E₂ → q ∉ E₂ → ¬Disjoint E₁ E₂) → F.card ≤ (ErdosMatching5.starTwoFamily (3 * r + 1) r).card",
+      "statement_sha256": "4ab306022789669ecf2bf0ff0adba882eb940054397fef72206ce23dd8fd5ca6"
+    },
+    {
+      "name": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3",
+      "statement": "∀ {n : ℕ}, 10 ≤ n → ∀ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform 3 F → ErdosMatching5.NoThreeMatching F → (F.card = n.choose 3 - (n - 2).choose 3 ↔ ErdosMatching5.IsStarTwo n 3 F)",
+      "statement_sha256": "3040f97b0850e9c65ca50481c4c0859c55968b2530aebfdde171d085bc0cc408"
+    },
+    {
+      "name": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2",
+      "statement": "∀ {n : ℕ}, 7 ≤ n → ∀ (F : Finset (Finset (Fin n))), ErdosMatching5.IsUniform 2 F → ErdosMatching5.NoThreeMatching F → (F.card = n.choose 2 - (n - 2).choose 2 ↔ ErdosMatching5.IsStarTwo n 2 F)",
+      "statement_sha256": "d8560cc6e32cdfdf473be18bf5c4df653cf1636a65b81e45dc569a1728f61a6c"
+    }
+  ],
+  "definitions": [
+    {
+      "name": "ErdosMatching5.DiagHolds",
+      "kind": "def",
+      "type": "ℕ → Prop",
+      "value": "fun (r : ℕ) =>\n  ∀ (F : Finset (Finset (Fin (3 * r + 1)))),\n    ErdosMatching5.IsUniform r F →\n      ErdosMatching5.NoThreeMatching F → F.card ≤ (3 * r + 1).choose r - (3 * r - 1).choose r"
+    },
+    {
+      "name": "ErdosMatching5.HasDisjointAvoiders",
+      "kind": "def",
+      "type": "{n : ℕ} → ℕ → Finset (Finset (Fin n)) → Prop",
+      "value": "fun {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) =>\n  ∃ B ∈ F, ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ ↑x) ∧ ∀ x ∈ C, j ≤ ↑x",
+      "value_typed": "fun {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) =>\n  ∃ B ∈ F, ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ (↑x : ℕ)) ∧ ∀ x ∈ C, j ≤ (↑x : ℕ)"
+    },
+    {
+      "name": "ErdosMatching5.HasThreeMatching",
+      "kind": "def",
+      "type": "{n : ℕ} → Finset (Finset (Fin n)) → Prop",
+      "value": "fun {n : ℕ} (F : Finset (Finset (Fin n))) => ∃ A ∈ F, ∃ B ∈ F, ∃ C ∈ F, Disjoint A B ∧ Disjoint A C ∧ Disjoint B C"
+    },
+    {
+      "name": "ErdosMatching5.IsShifted",
+      "kind": "def",
+      "type": "{n : ℕ} → Finset (Finset (Fin n)) → Prop",
+      "value": "fun {n : ℕ} (F : Finset (Finset (Fin n))) => ∀ (i j : Fin n), ↑i < ↑j → ErdosMatching5.shift i j F = F",
+      "value_typed": "fun {n : ℕ} (F : Finset (Finset (Fin n))) => ∀ (i j : Fin n), (↑i : ℕ) < (↑j : ℕ) → ErdosMatching5.shift i j F = F"
+    },
+    {
+      "name": "ErdosMatching5.IsStarTwo",
+      "kind": "def",
+      "type": "(n : ℕ) → ℕ → Finset (Finset (Fin n)) → Prop",
+      "value": "fun (n r : ℕ) (F : Finset (Finset (Fin n))) => ∃ (p : Fin n) (q : Fin n), p ≠ q ∧ F = ErdosMatching5.starTwoOn n r p q"
+    },
+    {
+      "name": "ErdosMatching5.IsUniform",
+      "kind": "def",
+      "type": "ℕ → {n : ℕ} → Finset (Finset (Fin n)) → Prop",
+      "value": "fun (r : ℕ) {n : ℕ} (F : Finset (Finset (Fin n))) => ∀ A ∈ F, A.card = r"
+    },
+    {
+      "name": "ErdosMatching5.NoThreeMatching",
+      "kind": "def",
+      "type": "{n : ℕ} → Finset (Finset (Fin n)) → Prop",
+      "value": "fun {n : ℕ} (F : Finset (Finset (Fin n))) => ¬ErdosMatching5.HasThreeMatching F"
+    },
+    {
+      "name": "ErdosMatching5.decidableHasDisjointAvoiders",
+      "kind": "instance",
+      "type": "{n : ℕ} → (j : ℕ) → (F : Finset (Finset (Fin n))) → Decidable (ErdosMatching5.HasDisjointAvoiders j F)",
+      "value": "fun {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) =>\n  {\n    decide :=\n      decide\n        (∃ (a : Finset (Fin n)) (_ : a ∈ F),\n          (fun (B : Finset (Fin n)) => ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ ↑x) ∧ ∀ x ∈ C, j ≤ ↑x) a),\n    reflects_decide := ⋯ }",
+      "value_typed": "fun {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))) =>\n  {\n    decide :=\n      decide\n        (∃ (a : Finset (Fin n)) (_ : a ∈ F),\n          (fun (B : Finset (Fin n)) => ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ (↑x : ℕ)) ∧ ∀ x ∈ C, j ≤ (↑x : ℕ)) a),\n    reflects_decide := ⋯ }",
+      "equations": [
+        {
+          "name": "ErdosMatching5.decidableHasDisjointAvoiders.eq_1",
+          "statement": "∀ {n : ℕ} (j : ℕ) (F : Finset (Finset (Fin n))), ErdosMatching5.decidableHasDisjointAvoiders j F = { decide := decide (∃ (a : Finset (Fin n)) (_ : a ∈ F), (fun (B : Finset (Fin n)) => ∃ C ∈ F, Disjoint B C ∧ (∀ x ∈ B, j ≤ (↑x : ℕ)) ∧ ∀ x ∈ C, j ≤ (↑x : ℕ)) a), reflects_decide := ⋯ }"
+        }
+      ]
+    },
+    {
+      "name": "ErdosMatching5.franklA",
+      "kind": "def",
+      "type": "(n : ℕ) → ℕ → ℕ → Finset (Finset (Fin n))",
+      "value": "fun (n r l : ℕ) => {A ∈ Finset.powersetCard r Finset.univ | l ≤ {x ∈ A | ↑x < 3 * l - 1}.card}",
+      "value_typed": "fun (n r l : ℕ) => {A ∈ Finset.powersetCard r Finset.univ | l ≤ {x ∈ A | (↑x : ℕ) < 3 * l - 1}.card}"
+    },
+    {
+      "name": "ErdosMatching5.hiltonMilnerTwo",
+      "kind": "def",
+      "type": "(n : ℕ) → ℕ → Fin n → Fin n → Finset (Fin n) → Finset (Finset (Fin n))",
+      "value": "fun (n r : ℕ) (p q : Fin n) (E₀ : Finset (Fin n)) =>\n  {E ∈ Finset.powersetCard r Finset.univ | p ∈ E ∨ q ∈ E ∧ ¬Disjoint E E₀ ∨ E = E₀}"
+    },
+    {
+      "name": "ErdosMatching5.hybridH",
+      "kind": "def",
+      "type": "(r : ℕ) → ℕ → Finset (Finset (Fin (3 * r + 1)))",
+      "value": "fun (r j : ℕ) => ErdosMatching5.hybridM1Down r j ∪ ErdosMatching5.hybridM2Down r j"
+    },
+    {
+      "name": "ErdosMatching5.hybridM1Down",
+      "kind": "def",
+      "type": "(r : ℕ) → ℕ → Finset (Finset (Fin (3 * r + 1)))",
+      "value": "fun (r j : ℕ) =>\n  {E ∈ Finset.powersetCard r Finset.univ |\n    j ≤ ErdosMatching5.prefixCount E (3 * j - 1) ∧ j + 1 ≤ ErdosMatching5.prefixCount E (r + 2 * j + 1)}"
+    },
+    {
+      "name": "ErdosMatching5.hybridM2Down",
+      "kind": "def",
+      "type": "(r : ℕ) → ℕ → Finset (Finset (Fin (3 * r + 1)))",
+      "value": "fun (r j : ℕ) => {E ∈ Finset.powersetCard r Finset.univ | r ≤ ErdosMatching5.prefixCount E (r + 2 * j + 1)}"
+    },
+    {
+      "name": "ErdosMatching5.jInvariant",
+      "kind": "def",
+      "type": "{n : ℕ} → ℕ → Finset (Finset (Fin n)) → ℤ",
+      "value": "fun {n : ℕ} (r : ℕ) (F : Finset (Finset (Fin n))) =>\n  have S := {j ∈ Finset.range r | ErdosMatching5.HasDisjointAvoiders j F};\n  if hS : S.Nonempty then ↑(S.max' hS) else -1",
+      "value_typed": "fun {n : ℕ} (r : ℕ) (F : Finset (Finset (Fin n))) =>\n  have S := {j ∈ Finset.range r | ErdosMatching5.HasDisjointAvoiders j F};\n  if hS : S.Nonempty then (↑(S.max' hS) : ℤ) else -1",
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ]
+    },
+    {
+      "name": "ErdosMatching5.linearRampWeight",
+      "kind": "def",
+      "type": "(r : ℕ) → Finset (Fin (3 * r + 1)) → ℚ",
+      "value": "fun (r : ℕ) (E : Finset (Fin (3 * r + 1))) =>\n  if E ∈ ErdosMatching5.raneyZeroFamily r then 0 else ErdosMatching5.rawLinearRamp r E"
+    },
+    {
+      "name": "ErdosMatching5.prefixCount",
+      "kind": "def",
+      "type": "{n : ℕ} → Finset (Fin n) → ℕ → ℕ",
+      "value": "fun {n : ℕ} (E : Finset (Fin n)) (m : ℕ) => {x ∈ E | ↑x < m}.card",
+      "value_typed": "fun {n : ℕ} (E : Finset (Fin n)) (m : ℕ) => {x ∈ E | (↑x : ℕ) < m}.card"
+    },
+    {
+      "name": "ErdosMatching5.raneyStarWeight",
+      "kind": "def",
+      "type": "(r : ℕ) → Finset (Fin (3 * r + 1)) → ℚ",
+      "value": "fun (r : ℕ) (E : Finset (Fin (3 * r + 1))) =>\n  if ⟨0, ⋯⟩ ∈ E then 1 else if E ∈ ErdosMatching5.raneyZeroFamily r then 0 else 1 / 2",
+      "equations": [
+        {
+          "name": "ErdosMatching5.raneyStarWeight.eq_1",
+          "statement": "∀ (r : ℕ) (E : Finset (Fin (3 * r + 1))), ErdosMatching5.raneyStarWeight r E = if ⟨0, ⋯⟩ ∈ E then 1 else if E ∈ ErdosMatching5.raneyZeroFamily r then 0 else 1 / 2"
+        }
+      ]
+    },
+    {
+      "name": "ErdosMatching5.raneyZeroFamily",
+      "kind": "def",
+      "type": "(r : ℕ) → Finset (Finset (Fin (3 * r + 1)))",
+      "value": "fun (r : ℕ) =>\n  {E ∈ Finset.powersetCard r Finset.univ | ∀ (m : Fin (3 * r + 2)), 3 * ErdosMatching5.prefixCount E ↑m ≤ ↑m}",
+      "value_typed": "fun (r : ℕ) =>\n  {E ∈ Finset.powersetCard r Finset.univ |\n    ∀ (m : Fin (3 * r + 2)), 3 * ErdosMatching5.prefixCount E (↑m : ℕ) ≤ (↑m : ℕ)}"
+    },
+    {
+      "name": "ErdosMatching5.rawLinearRamp",
+      "kind": "def",
+      "type": "(r : ℕ) → Finset (Fin (3 * r + 1)) → ℚ",
+      "value": "fun (r : ℕ) (E : Finset (Fin (3 * r + 1))) =>\n  if ErdosMatching5.prefixCount E (2 * r + 2) ≤ 2 then 0 else ↑(ErdosMatching5.prefixCount E (2 * r + 2) - 2) / (↑r - 2)",
+      "value_typed": "fun (r : ℕ) (E : Finset (Fin (3 * r + 1))) =>\n  if ErdosMatching5.prefixCount E (2 * r + 2) ≤ 2 then 0\n  else (↑(ErdosMatching5.prefixCount E (2 * r + 2) - 2) : ℚ) / ((↑r : ℚ) - 2)",
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ]
+    },
+    {
+      "name": "ErdosMatching5.shift",
+      "kind": "def",
+      "type": "{n : ℕ} → Fin n → Fin n → Finset (Finset (Fin n)) → Finset (Finset (Fin n))",
+      "value": "fun {n : ℕ} (i j : Fin n) (F : Finset (Finset (Fin n))) => Finset.image (ErdosMatching5.shiftMember i j F) F"
+    },
+    {
+      "name": "ErdosMatching5.shiftMember",
+      "kind": "def",
+      "type": "{n : ℕ} → Fin n → Fin n → Finset (Finset (Fin n)) → Finset (Fin n) → Finset (Fin n)",
+      "value": "fun {n : ℕ} (i j : Fin n) (F : Finset (Finset (Fin n))) (A : Finset (Fin n)) =>\n  if ErdosMatching5.shiftSet i j A ∈ F then A else ErdosMatching5.shiftSet i j A"
+    },
+    {
+      "name": "ErdosMatching5.shiftSet",
+      "kind": "def",
+      "type": "{n : ℕ} → Fin n → Fin n → Finset (Fin n) → Finset (Fin n)",
+      "value": "fun {n : ℕ} (i j : Fin n) (A : Finset (Fin n)) => if j ∈ A ∧ i ∉ A then insert i (A.erase j) else A"
+    },
+    {
+      "name": "ErdosMatching5.starTwoFamily",
+      "kind": "def",
+      "type": "(n : ℕ) → ℕ → Finset (Finset (Fin n))",
+      "value": "fun (n r : ℕ) => {A ∈ Finset.powersetCard r Finset.univ | ∃ x ∈ A, ↑x < 2}",
+      "value_typed": "fun (n r : ℕ) => {A ∈ Finset.powersetCard r Finset.univ | ∃ x ∈ A, (↑x : ℕ) < 2}"
+    },
+    {
+      "name": "ErdosMatching5.starTwoOn",
+      "kind": "def",
+      "type": "(n : ℕ) → ℕ → Fin n → Fin n → Finset (Finset (Fin n))",
+      "value": "fun (n r : ℕ) (p q : Fin n) => {E ∈ Finset.powersetCard r Finset.univ | p ∈ E ∨ q ∈ E}"
+    }
+  ],
+  "footguns": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.DiagHolds",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.as6_hilton_milner_gap",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.franklA",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.hybridM1Down",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ErdosMatching5.raneyStarWeight",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ErdosMatching5.rawLinearRamp",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.rawLinearRamp",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    }
+  ]
+}

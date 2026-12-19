@@ -32,7 +32,7 @@ Formalizes:
    or unshifted).
 5. **Shifted Extremal Uniqueness Bridge (`shiftedEMC5_unique_CNF`, `shiftedEMC5_forceAvoider_CNF`,
    `uniqueness_shifted_starTwo_16_5`):**
-   Matches `R19-1/review/rv_gen.py` (`rv_16_5_2366_force34567.cnf`), certifying that
+   Matches the shifted-uniqueness CNF encoding (`rv_16_5_2366_force34567.cnf`), certifying that
    `starTwoFamily 16 5` is the unique shifted extremal family of size `2,366`.
 6. **Headline Erdős #1020 `(r = 5, s = 2)` Theorems (`erdos_1020_r5_s2_n14`,
    `erdos_1020_r5_s2_n15`, `erdos_1020_r5_s2_n16`, `erdos_1020_r5_s2_all_n_of_diag4`,
@@ -981,7 +981,7 @@ def nonStarClause (n r : ℕ) : Clause (EMCVar n) :=
     (fun s => Lit.pos (.mem s))
 
 /-- The minimal `{0, 1}`-avoiding `5`-subset `{2, 3, 4, 5, 6}` of `Fin 16`
-(`{3, 4, 5, 6, 7}` in 1-indexed `R19-1/review/rv_gen.py`). -/
+(`{3, 4, 5, 6, 7}` in 1-indexed vertex numbering). -/
 def firstAvoiderList16_5 : List (Fin 16) :=
   [⟨2, by decide⟩, ⟨3, by decide⟩, ⟨4, by decide⟩, ⟨5, by decide⟩, ⟨6, by decide⟩]
 
@@ -990,7 +990,7 @@ def shiftedEMC5_unique_CNF : CNF (EMCVar 16) :=
   shiftedFamilyAtLeastCNF 16 5 2366 ++ [nonStarClause 16 5]
 
 /-- Shifted uniqueness CNF on `(16, 5)` forcing the minimal `{0, 1}`-avoider `{2, 3, 4, 5, 6}`,
-matching `R19-1/review/rv_gen.py 2366 --force 3,4,5,6,7` (`rv_16_5_2366_force34567.cnf`). -/
+matching the 1-indexed force-avoider CNF encoding (`rv_16_5_2366_force34567.cnf`). -/
 def shiftedEMC5_forceAvoider_CNF : CNF (EMCVar 16) :=
   shiftedFamilyAtLeastCNF 16 5 2366 ++ [[.pos (.mem firstAvoiderList16_5)]]
 
@@ -1163,7 +1163,7 @@ theorem erdos_1020_r5_s2_n15 :
   omega
 
 /-- **`D(5) = 2,366` on `Fin 16` from RUP Certificate Alone:** given a verified RUP refutation of
-`shiftedEMC5_CNF` (`R19-1` `drat-trim s VERIFIED`), the maximum `5`-uniform `NoThreeMatching`
+`shiftedEMC5_CNF` (`drat-trim s VERIFIED`), the maximum `5`-uniform `NoThreeMatching`
 family on `Fin 16` (shifted or unshifted!) has exact size `2,366 = C(16, 5) - C(14, 5)`. -/
 theorem erdos_1020_r5_s2_n16
     (h_rup_5 : ∃ proof, checkRUPProof shiftedEMC5_CNF proof = true) :
@@ -1180,8 +1180,10 @@ theorem erdos_1020_r5_s2_n16
 /-- **Headline Erdős #1020 `(r = 5, s = 2)` Theorem for ALL `n ≥ 14` (given `DiagHolds 4` +
 `h_rup_5`):**
 Notice `DiagHolds 1`, `DiagHolds 2`, and `DiagHolds 3` are proved **100% unconditionally** in
-`ShiftingAndReduction.lean`, so only `DiagHolds 4` (published theorem of Hou–Hu–Liu /
-Frankl–Lu–Ma–Wu / Babanskyy, also `drat-trim VERIFIED` in `R19-1`) and `h_rup_5` are needed to
+`ShiftingAndReduction.lean`, so in this auxiliary SAT/RUP bridge only `DiagHolds 4`
+(cf. prior `r = 4` benchmarks: Hou–Hu–Liu `arXiv:2605.26060` for `s ≥ 6004` and
+Babanskyy 2026 unrefereed computer-assisted claim for all `s ≥ 1`; also proved
+unconditionally in-kernel in `Diag4Cert.lean`) and `h_rup_5` are needed to
 settle `r = 5, s = 2` across EVERY `n ≥ 14` (`2,002` at `n = 14, 15`, and `C(n, 5) - C(n - 2, 5)`
 for all `n ≥ 16`, starting at `2,366` for `n = 16`). -/
 theorem erdos_1020_r5_s2_all_n_of_diag4

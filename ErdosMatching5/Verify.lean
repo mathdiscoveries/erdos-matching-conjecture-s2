@@ -9,12 +9,13 @@ public import ErdosMatching5
 /-!
 # Axiom Verification Audit for `ErdosMatching5`
 
-Prints the Lean 4 kernel axioms used by every public theorem and lemma in
-`ErdosMatching5` (237/237 declarations covering `#15 R19-1-1` + `R20-2` +
-`emc-s2-all-r` + Shadow `AS6` + Lean v2 upgrade — Erdős #1020 `s = 2` Matching Conjecture,
+Prints the Lean 4 kernel axioms used by the `334` explicitly listed public
+theorems and lemmas in `ErdosMatching5` (distinct from public
+definitions/structures and the `62` separately checked tests in
+`ErdosMatching5/Sanity.lean`), covering the Erdős #1020 `s = 2` Matching Conjecture,
 Frankl shifting, Kleitman `n = 3r`, pivotal diagonal reduction, unconditional `D(1..3)`,
 Interval Gale–Hall packing, `hybridH r j` refutation of `Conjecture H` for `r ≥ 8`,
-unshifted `Theorem K`, Shadow `AS6` `J ≥ r - 2` & Hilton–Milner gap, equisatisfiable
+unshifted `Theorem K`, `J ≥ r - 2` & Hilton–Milner gap, equisatisfiable
 shifted-family CNF + verified RUP bridge for `D(5) = 2,366` and all `n ≥ 14`,
 full **unshifted** extremal uniqueness via Kneser-graph shift lifting & link propagation
 (`r = 2, n ≥ 7`; `r = 3, n ≥ 10`; `r = 5, n = 16` & all `n ≥ 16`), exact Raney Cycle Lemma

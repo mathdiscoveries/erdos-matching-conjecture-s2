@@ -10,10 +10,13 @@ public import ErdosMatching5.UnconditionalR5
 /-!
 # Unified Draft 4 Axiom Audit (`VerifyDraft4.lean`)
 
-Prints Lean 4 kernel axioms for every public declaration in `ErdosMatching5`
-(237 original declarations from `Verify.lean` plus 97 unconditional Max-Lean
-declarations from `VerifyMaxLean.lean`, closing `r = 4, 5` unconditionally
-without external SAT/RUP hypotheses).
+Prints Lean 4 kernel axioms for the `334` explicitly listed public theorems
+and lemmas in `ErdosMatching5` (`237` original declarations from `Verify.lean`
+plus `97` unconditional Max-Lean declarations from `VerifyMaxLean.lean`,
+closing `r = 4, 5` unconditionally without external SAT/RUP hypotheses). Public
+definitions/structures (tracked separately in the verification receipt) and the
+`62` tests in `ErdosMatching5/Sanity.lean` are not enumerated by these `#print axioms`
+queries.
 -/
 
 #print axioms ErdosMatching5.noThreeMatching_mono

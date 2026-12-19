@@ -6,7 +6,7 @@
     }
   ],
   "title": "Erdős Matching Conjecture, s = 2 (Erdős #1020): Unconditional D(5) = 2,366, All-r Bounds, and a Conjecture H Refutation",
-  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of all 14 of 14 main results (11 of 11 abstract claims, 334 audited public declarations in ErdosMatching5.VerifyDraft4, 16 compared theorems in Palomar Comparator, zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only, zero external SAT/DRAT certificates): settles the s = 2 Erdős Matching Conjecture unconditionally for all 1 <= r <= 5 and n >= 3r - 1 (including D(4) = 385, D(5) = 2,366, m(n, 5, 2) for all n >= 14, and complete 2-star uniqueness for r = 2, 3, 5) via 13 rfl-checked scaled integer LP dual certificates on a depth-4 radix-8 tree and an all-r cover-3 odd-cycle bound; plus all-r Katona-cycle, Hilton-Milner, and slice bounds, Conjecture H refutations for r >= 6 and r >= 8, and Raney-star and linear-ramp LP barriers. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of all 14 of 14 main results (11 of 11 abstract claims, 334 public theorems and lemmas explicitly listed in ErdosMatching5/VerifyDraft4.lean, 62 separately checked sanity tests in ErdosMatching5/Sanity.lean, and 16 compared theorems in Challenge.lean / Solution.lean, zero external SAT/DRAT certificates; Solution.lean and the audited library contain zero sorry, zero native_decide, and standard axioms propext, Classical.choice, and Quot.sound only, while Challenge.lean holds the 16 intentional Palomar Comparator sorry placeholders): gives self-contained pure-kernel proofs of the previously established r <= 3 and r = 4 (D(4) = 385, 1 LP certificate) cases together with unconditional D(5) = 2,366 (11 LP certificates), m(n, 5, 2) for all n >= 14, and complete 2-star uniqueness for r = 2, 3, and 5 (using a 13th LP certificate and an all-r cover-3 odd-cycle theorem); plus all-r Katona-cycle, Hilton-Milner, and slice bounds, Conjecture H refutations for r >= 6 and r >= 8, and Raney-star and linear-ramp LP barriers. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -26,6 +26,106 @@
     },
     {
       "identifier": "https://arxiv.org/abs/1205.6847",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jcta.2013.01.008",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/bf02024498",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/s0021-9800(68)80050-x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1202.4196",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1093/qmath/27.1.25",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.06126",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0095-8956(72)90054-8",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/s0002-9947-1960-0114765-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2605.26060",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1112/jlms/s1-10.37.26",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1093/qmath/12.1.313",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/s0021-9800(68)80039-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/11564751_73",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/s096354831100068x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1107.5544",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jctb.2022.08.002",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1556/012.2025.04330",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2404.12971",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.19118",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.16203",
       "relation": "references",
       "resource_type": "publication-preprint"
     }

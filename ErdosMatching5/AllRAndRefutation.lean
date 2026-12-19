@@ -2669,7 +2669,7 @@ theorem katona_circle_weight_le {r : ℕ} (hr : 2 ≤ r)
     rw [hW_split]
     exact le_trans (Nat.add_le_add hsum1 hsum2) (by dsimp only [M]; omega)
 
-/-- **`Theorem K` (`R20-2-1` / `m1-report.md` / `AS6` — Unconditional All-`r` Unshifted Bound):**
+/-- **`Theorem K` (Unconditional All-`r` Unshifted Bound):**
 For EVERY `r ≥ 2` and EVERY (not necessarily shifted) `r`-uniform `NoThreeMatching` family `F`
 on `Fin (3r + 1)`, if there exist two distinct vertices `p ≠ q` such that all `{p, q}`-avoiding
 edges of `F` pairwise intersect (`ν(F_0({p, q})) ≤ 1`), then

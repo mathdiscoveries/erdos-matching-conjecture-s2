@@ -1,0 +1,258 @@
+{
+  "schema_version": 2,
+  "target": "ErdosMatching5",
+  "spec_module": "Challenge",
+  "sources_sha256": "f7bc459d1443d0353c2f78af889485294941ae2eb6f263bcb738030b80ecd0f2",
+  "spec_sha256": "f9b2a4c6fc464df81f5cb8cc93f5f2908c8a2f7a8128aa98d61d6daba134327c",
+  "scope": "Theorems 1–14 and Propositions D4–D5, with their 24 supporting definitions, on the stated domains.",
+  "out_of_scope_note": "The diagonal conjecture for r ≥ 6 remains open. The source describes a reduction to shifted families with 2 ≤ J_r(F) ≤ r−3. Fractional-weight feasibility, the Gale–Hall packing equivalence, Frankl’s difference identity and the sequential-counter CNF equisatisfiability bridge lie outside these 16 compared statements.",
+  "claims": [
+    {
+      "id": "T1",
+      "informal_statement": "For every $n \\ge 14$, every $5$-uniform family $\\mathcal{F}$ of subsets of $[n]$ with no three pairwise disjoint members satisfies $|\\mathcal{F}| \\le \\max\\{2002, \\binom{n}{5} - \\binom{n - 2}{5}\\}$, and some such family attains equality.",
+      "lean_theorem": "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "20649126c80cea8cdce9b28ee79f6cdb908c1c1b0a7cbf5a21d9e11abb824814",
+      "nonvacuous_witness": "ErdosMatching5Sanity.erdos_1020_r5_s2_all_n_unconditional_nonvacuous"
+    },
+    {
+      "id": "T2",
+      "informal_statement": "For every $n \\ge 16$ and every $5$-uniform family $\\mathcal{F}$ of subsets of $[n]$ with no three pairwise disjoint members, $|\\mathcal{F}| = \\binom{n}{5} - \\binom{n - 2}{5}$ holds exactly when $\\mathcal{F}$ is a complete $2$-star.",
+      "lean_theorem": "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "b38da4852b619116ac31b2fbd174776472a7e50582c332fb445aced7b9b7e25d",
+      "nonvacuous_witness": "ErdosMatching5Sanity.uniqueness_unshifted_starTwo_ge_16_5_unconditional_nonvacuous"
+    },
+    {
+      "id": "T3",
+      "informal_statement": "Every $5$-uniform family of subsets of $[15]$ with no three pairwise disjoint members has at most $2002$ members, and some such family has exactly $2002$ members.",
+      "lean_theorem": "ErdosMatching5.erdos_1020_r5_s2_n15",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "8d50eaa057605c5f147b71bdf8ae61287910a2235122eb924336938ce681a533",
+      "nonvacuous_witness": ""
+    },
+    {
+      "id": "T4",
+      "informal_statement": "For $1 \\le r \\le 5$ and $n \\ge 3r - 1$, every $r$-uniform family $\\mathcal{F}$ of subsets of $[n]$ with no three pairwise disjoint members satisfies $|\\mathcal{F}| \\le \\max\\{\\binom{3r - 1}{r}, \\binom{n}{r} - \\binom{n - 2}{r}\\}$.",
+      "lean_theorem": "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "4cdff85e7dcb18d3e2d6f06062f413fe85417990d0cc729e76524de330bcadd1",
+      "nonvacuous_witness": "ErdosMatching5Sanity.erdos_1020_s2_r_le_5_all_n_unconditional_nonvacuous"
+    },
+    {
+      "id": "T5",
+      "informal_statement": "For $n \\ge 7$ and every $2$-uniform family $\\mathcal{F}$ of subsets of $[n]$ with no three pairwise disjoint members, $|\\mathcal{F}| = \\binom{n}{2} - \\binom{n - 2}{2}$ holds exactly when $\\mathcal{F}$ is a complete $2$-star.",
+      "lean_theorem": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "d8560cc6e32cdfdf473be18bf5c4df653cf1636a65b81e45dc569a1728f61a6c",
+      "nonvacuous_witness": "ErdosMatching5Sanity.uniqueness_unshifted_starTwo_ge_7_2_nonvacuous"
+    },
+    {
+      "id": "T6",
+      "informal_statement": "For $n \\ge 10$ and every $3$-uniform family $\\mathcal{F}$ of subsets of $[n]$ with no three pairwise disjoint members, $|\\mathcal{F}| = \\binom{n}{3} - \\binom{n - 2}{3}$ holds exactly when $\\mathcal{F}$ is a complete $2$-star.",
+      "lean_theorem": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "3040f97b0850e9c65ca50481c4c0859c55968b2530aebfdde171d085bc0cc408",
+      "nonvacuous_witness": "ErdosMatching5Sanity.uniqueness_unshifted_starTwo_ge_10_3_nonvacuous"
+    },
+    {
+      "id": "T7",
+      "informal_statement": "Let $r \\ge 2$, let $\\mathcal{F}$ be an $r$-uniform family of subsets of $[3r + 1]$ with no three pairwise disjoint members, and let $p \\neq q$ be points of $[3r + 1]$. If every two members of $\\mathcal{F}$ that avoid both $p$ and $q$ intersect, then $|\\mathcal{F}| \\le |A_1|$.",
+      "lean_theorem": "ErdosMatching5.theorem_K_unshifted",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "4ab306022789669ecf2bf0ff0adba882eb940054397fef72206ce23dd8fd5ca6",
+      "nonvacuous_witness": "ErdosMatching5Sanity.theorem_K_unshifted_nonvacuous"
+    },
+    {
+      "id": "T8",
+      "informal_statement": "Let $r \\ge 2$, let $\\mathcal{F}$ be an $r$-uniform family of subsets of $[3r + 1]$ with no three pairwise disjoint members, let $p \\neq q$ be points of $[3r + 1]$, and suppose $\\mathcal{F}_0 = \\{E \\in \\mathcal{F} : p \\notin E,\\ q \\notin E\\}$ is nonempty. Then $|\\mathcal{F}| + \\binom{2r - 1}{r - 1} \\le |A_1| + |\\mathcal{F}_0|$.",
+      "lean_theorem": "ErdosMatching5.as6_hilton_milner_gap",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "8dd316480153e41a2cb5dfc4e546d398cdd9aca757629259ddd229d568473f9d",
+      "nonvacuous_witness": "ErdosMatching5Sanity.as6_hilton_milner_gap_nonvacuous"
+    },
+    {
+      "id": "T9",
+      "informal_statement": "Let $r \\ge 4$, let $p \\neq q$ be points of $[3r + 1]$, and let $E_0$ be an $r$-subset of $[3r + 1]$ containing neither $p$ nor $q$. Then $|\\mathcal{H}_{r, 1}| < |\\mathcal{H}^{(r)}(3r + 1, 2; p, q, E_0)|$.",
+      "lean_theorem": "ErdosMatching5.hiltonMilnerTwo_diag_gt_hybridH1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "2b4bf5b53bea880fc6bf1ac1d48b2a11a9f026050ddcabd26625fa9d9318c573",
+      "nonvacuous_witness": "ErdosMatching5Sanity.hiltonMilnerTwo_diag_gt_hybridH1_nonvacuous"
+    },
+    {
+      "id": "T10",
+      "informal_statement": "For every $r \\ge 8$, the family $\\mathcal{H}_{r, 2}$ is left-shifted, $r$-uniform, has no three pairwise disjoint members, satisfies $J_r(\\mathcal{H}_{r, 2}) = 2$, and satisfies $|A_3(3r + 1, r)| < |\\mathcal{H}_{r, 2}| < |A_2(3r + 1, r)|$ and $|\\mathcal{H}_{r, 2}| < |A_1|$.",
+      "lean_theorem": "ErdosMatching5.refutation_conjecture_H_ge_8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "01b399257989bf0616cc3624f779b71bc5a72a76f4124eb53efe9cc207c87bc3",
+      "nonvacuous_witness": "ErdosMatching5Sanity.refutation_conjecture_H_ge_8_nonvacuous"
+    },
+    {
+      "id": "T11",
+      "informal_statement": "For every $r \\ge 6$, the family $\\mathcal{H}_{r, 1}$ is left-shifted, $r$-uniform, has no three pairwise disjoint members, satisfies $J_r(\\mathcal{H}_{r, 1}) = 1$, and satisfies $|A_2(3r + 1, r)| < |\\mathcal{H}_{r, 1}| < |A_1|$.",
+      "lean_theorem": "ErdosMatching5.refutation_conjecture_H_j1_ge_6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "5a37d88be1e890f0f52eba0f92ff91add8f1f1bc733218d1014432ee0644870b",
+      "nonvacuous_witness": "ErdosMatching5Sanity.refutation_conjecture_H_j1_ge_6_nonvacuous"
+    },
+    {
+      "id": "T12",
+      "informal_statement": "Let $r \\ge 5$ and let $\\mathcal{F}$ be a left-shifted $r$-uniform family of subsets of $[3r + 1]$ with no three pairwise disjoint members that contains two disjoint members avoiding $[r - 2]$. Then $|\\mathcal{F}| < |A_1|$.",
+      "lean_theorem": "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "d79c148ddc5ca9d8574d4c666ea0723a1a5f2c427e31674ecc50a2c45b439f6b",
+      "nonvacuous_witness": "ErdosMatching5Sanity.as6_j_ge_r_sub_2_lt_starTwo_nonvacuous"
+    },
+    {
+      "id": "T13",
+      "informal_statement": "For every $r \\ge 4$, $|A_1| < \\sum_{E} \\hat y_E$, the sum taken over all $r$-subsets $E$ of $[3r + 1]$.",
+      "lean_theorem": "ErdosMatching5.raneyStarWeight_gt_starTwo",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "3ccb4ccf661f37d8038017c907c9b4937abc9934e8a501b1ef42c1acf60cc1fd",
+      "nonvacuous_witness": "ErdosMatching5Sanity.raneyStarWeight_gt_starTwo_nonvacuous"
+    },
+    {
+      "id": "T14",
+      "informal_statement": "For every $r \\ge 7$, $|A_1| < \\sum_{E} y^*_E$, the sum taken over all $r$-subsets $E$ of $[3r + 1]$.",
+      "lean_theorem": "ErdosMatching5.linearRampWeight_gt_starTwo",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "eb3c40c283351b584cfe7aedd1c73e74548cb11e76df51e023269b3110f2b640",
+      "nonvacuous_witness": "ErdosMatching5Sanity.linearRampWeight_gt_starTwo_nonvacuous"
+    },
+    {
+      "id": "D4",
+      "informal_statement": "The diagonal bound $D(4)$ holds: every $4$-uniform family $\\mathcal{F}$ of subsets of $[13]$ with no three pairwise disjoint members satisfies $|\\mathcal{F}| \\le \\binom{13}{4} - \\binom{11}{4} = 385$.",
+      "lean_theorem": "ErdosMatching5.Diag4Cert.diagHolds_4_unconditional",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "56586e6b1411c07ea49a00b26e33eee7f75dfd20b3554e4e46c1a187b6886fdd",
+      "nonvacuous_witness": "ErdosMatching5Sanity.diagHolds_4_unconditional_nonvacuous"
+    },
+    {
+      "id": "D5",
+      "informal_statement": "The diagonal bound $D(5)$ holds: every $5$-uniform family $\\mathcal{F}$ of subsets of $[16]$ with no three pairwise disjoint members satisfies $|\\mathcal{F}| \\le \\binom{16}{5} - \\binom{14}{5} = 2{,}366$.",
+      "lean_theorem": "ErdosMatching5.UnconditionalR5.diagHolds_5_unconditional",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d338efadafb2bf12b0588cee2e24389fcb20a514ecb67f05322203fcb6d86d36",
+      "nonvacuous_witness": "ErdosMatching5Sanity.diagHolds_5_unconditional_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.DiagHolds",
+      "justification": "At r=4,5 the inner 3r−1 is positive. In general its natural value is ≤3r+1, so monotonicity of C(·,r) prevents truncation of the outer difference. At r=0 the inner value saturates to 0 and the bound is 1−1=0. No compared theorem uses that endpoint.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.erdos_1020_r5_s2_all_n_unconditional",
+      "justification": "n≥14 makes n−2 ordinary. Inclusion of an (n−2)-point universe in an n-point universe shows C(n−2,5)≤C(n,5) in both the bound and attainment.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.erdos_1020_s2_r_le_5_all_n_unconditional",
+      "justification": "r≥1 gives 3r−1≥2, hence n≥2. Both inner index differences are ordinary, and C(n−2,r)≤C(n,r) by subset inclusion.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.UnconditionalR5.uniqueness_unshifted_starTwo_ge_16_5_unconditional",
+      "justification": "n≥16 makes n−2 ordinary and C(n−2,5)≤C(n,5) by subset inclusion.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.as6_hilton_milner_gap",
+      "justification": "r≥2 gives 2r≥1 and r≥1, so both natural arguments 2r−1 and r−1 of C are ordinary differences.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.as6_j_ge_r_sub_2_lt_starTwo",
+      "justification": "r≥5 gives r−2≥3, so the avoided prefix has the promised length.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.franklA",
+      "justification": "ℓ≥1 in the source ensures 3ℓ≥1. At the extra input ℓ=0 the prefix length is 0 and its lower bound is automatic.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.hybridM1Down",
+      "justification": "At j=1,2 in the compared theorems, 3j≥1. At j=0 Lean uses c_E(0)≥0; the source's c_E(−1) lacks an explicit convention, but an empty prefix or any natural count makes the inequality automatic.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.jInvariant",
+      "justification": "The only occurrence is unary negation of 1 in ℤ for an empty set of candidates. This static flag has no kernel HSub at Nat.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ErdosMatching5.raneyStarWeight",
+      "justification": "The fallback value is (1:ℚ)/2, with fixed nonzero denominator, after testing the first point and zero-family branches.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ErdosMatching5.rawLinearRamp",
+      "justification": "The denominator is (↑r:ℚ)−2; T14 requires r≥7. Even on all source r-sets, c>2 implies r>2. The unrestricted kernel function is total, including at off-domain inputs at r=2.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.rawLinearRamp",
+      "justification": "The numerator uses natural subtraction only in the branch c_E(2r+2)>2. It is the ordinary positive difference before the cast to ℚ.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_10_3",
+      "justification": "n≥10 makes n−2 ordinary and C(n−2,3)≤C(n,3) by subset inclusion.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ErdosMatching5.uniqueness_unshifted_starTwo_ge_7_2",
+      "justification": "n≥7 makes n−2 ordinary and C(n−2,2)≤C(n,2) by subset inclusion.",
+      "blocking": false
+    }
+  ],
+  "shipped_source_files": 22
+}
