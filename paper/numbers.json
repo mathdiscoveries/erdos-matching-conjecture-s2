@@ -1,0 +1,693 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "instant_witness_box",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diag_rhs_r1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m15_5_2_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c16_5_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c13_4_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "psi4_psi5_t",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "crossover_n16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "enum_16_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "enum_25_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "h82_refutes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "enum_19_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_card_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_star_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "raney_star_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ramp_r7_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identities_r1_40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "conjh_bases",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "frankl_slices_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "slice_windows",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dual_cert_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dual_cert_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rup_emc1_replay",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_receipt_counts",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "check_r_max",
+      "note": "input_param:upper r bound for all-r identity verification",
+      "raw": "40"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tbl_r5_values": "14 & 2002 & uncond. & 19 & 5440 & uncond. \\\\\n15 & 2002 & uncond. & 20 & 6936 & uncond. \\\\\n16 & 2366 & uncond. & 21 & 8721 & uncond. \\\\\n17 & 3185 & uncond. & 22 & 10{,}830 & uncond. \\\\\n18 & 4200 & uncond. & & & \\\\"
+  },
+  "values": {
+    "a1_22_7": {
+      "auxiliary": false,
+      "key": "a1_22_7",
+      "note": "",
+      "ratio": null,
+      "raw": "93024",
+      "tex": "93{,}024",
+      "word": "ninety-three thousand twenty-four"
+    },
+    "bab_floor": {
+      "auxiliary": false,
+      "key": "bab_floor",
+      "note": "",
+      "ratio": null,
+      "raw": "384",
+      "tex": "384",
+      "word": "three hundred eighty-four"
+    },
+    "c13_4": {
+      "auxiliary": false,
+      "key": "c13_4",
+      "note": "",
+      "ratio": null,
+      "raw": "715",
+      "tex": "715",
+      "word": "seven hundred fifteen"
+    },
+    "c16_5": {
+      "auxiliary": false,
+      "key": "c16_5",
+      "note": "",
+      "ratio": null,
+      "raw": "4368",
+      "tex": "4368",
+      "word": "four thousand three hundred sixty-eight"
+    },
+    "check_r_max": {
+      "auxiliary": false,
+      "key": "check_r_max",
+      "note": "input_param:upper r bound for all-r identity verification",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "d1_val": {
+      "auxiliary": false,
+      "key": "d1_val",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "d2_val": {
+      "auxiliary": false,
+      "key": "d2_val",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "d3_val": {
+      "auxiliary": false,
+      "key": "d3_val",
+      "note": "",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "d4_val": {
+      "auxiliary": false,
+      "key": "d4_val",
+      "note": "",
+      "ratio": null,
+      "raw": "385",
+      "tex": "385",
+      "word": "three hundred eighty-five"
+    },
+    "d5_val": {
+      "auxiliary": false,
+      "key": "d5_val",
+      "note": "",
+      "ratio": null,
+      "raw": "2366",
+      "tex": "2{,}366",
+      "word": "two thousand three hundred sixty-six"
+    },
+    "dual2_active": {
+      "auxiliary": false,
+      "key": "dual2_active",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "dual2_cov": {
+      "auxiliary": false,
+      "key": "dual2_cov",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "dual2_part": {
+      "auxiliary": false,
+      "key": "dual2_part",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "dual2_raney": {
+      "auxiliary": false,
+      "key": "dual2_raney",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "dual2_sets": {
+      "auxiliary": false,
+      "key": "dual2_sets",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "dual2_terms": {
+      "auxiliary": false,
+      "key": "dual2_terms",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "dual2_ub": {
+      "auxiliary": false,
+      "key": "dual2_ub",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "dual3_active": {
+      "auxiliary": false,
+      "key": "dual3_active",
+      "note": "",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "dual3_cov": {
+      "auxiliary": false,
+      "key": "dual3_cov",
+      "note": "",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "dual3_part": {
+      "auxiliary": false,
+      "key": "dual3_part",
+      "note": "",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "dual3_raney": {
+      "auxiliary": false,
+      "key": "dual3_raney",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "dual3_sets": {
+      "auxiliary": false,
+      "key": "dual3_sets",
+      "note": "",
+      "ratio": null,
+      "raw": "84",
+      "tex": "84",
+      "word": "eighty-four"
+    },
+    "dual3_terms": {
+      "auxiliary": false,
+      "key": "dual3_terms",
+      "note": "",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "dual3_ub": {
+      "auxiliary": false,
+      "key": "dual3_ub",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "frankl_below_count": {
+      "auxiliary": false,
+      "key": "frankl_below_count",
+      "note": "",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "frankl_r5_n": {
+      "auxiliary": false,
+      "key": "frankl_r5_n",
+      "note": "",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "h61_delta": {
+      "auxiliary": false,
+      "key": "h61_delta",
+      "note": "",
+      "ratio": null,
+      "raw": "637",
+      "tex": "637",
+      "word": "six hundred thirty-seven"
+    },
+    "h61_low": {
+      "auxiliary": false,
+      "key": "h61_low",
+      "note": "",
+      "ratio": null,
+      "raw": "504",
+      "tex": "504",
+      "word": "five hundred four"
+    },
+    "h61_surplus": {
+      "auxiliary": false,
+      "key": "h61_surplus",
+      "note": "",
+      "ratio": null,
+      "raw": "140",
+      "tex": "140",
+      "word": "one hundred forty"
+    },
+    "h82_delta": {
+      "auxiliary": false,
+      "key": "h82_delta",
+      "note": "",
+      "ratio": null,
+      "raw": "12852",
+      "tex": "12{,}852",
+      "word": "twelve thousand eight hundred fifty-two"
+    },
+    "h82_low": {
+      "auxiliary": false,
+      "key": "h82_low",
+      "note": "",
+      "ratio": null,
+      "raw": "9240",
+      "tex": "9240",
+      "word": "nine thousand two hundred forty"
+    },
+    "h82_surplus": {
+      "auxiliary": false,
+      "key": "h82_surplus",
+      "note": "",
+      "ratio": null,
+      "raw": "3653",
+      "tex": "3653",
+      "word": "three thousand six hundred fifty-three"
+    },
+    "hm_16_5": {
+      "auxiliary": false,
+      "key": "hm_16_5",
+      "note": "",
+      "ratio": null,
+      "raw": "2241",
+      "tex": "2241",
+      "word": "two thousand two hundred forty-one"
+    },
+    "j2_r5_branches": {
+      "auxiliary": false,
+      "key": "j2_r5_branches",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "lean_closure_files": {
+      "auxiliary": false,
+      "key": "lean_closure_files",
+      "note": "",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "lean_compared": {
+      "auxiliary": false,
+      "key": "lean_compared",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "lean_decls": {
+      "auxiliary": false,
+      "key": "lean_decls",
+      "note": "",
+      "ratio": null,
+      "raw": "334",
+      "tex": "334",
+      "word": "three hundred thirty-four"
+    },
+    "lean_lp_certs": {
+      "auxiliary": false,
+      "key": "lean_lp_certs",
+      "note": "",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "lean_main_count": {
+      "auxiliary": false,
+      "key": "lean_main_count",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "m15_5_2": {
+      "auxiliary": false,
+      "key": "m15_5_2",
+      "note": "",
+      "ratio": null,
+      "raw": "2002",
+      "tex": "2{,}002",
+      "word": "two thousand two"
+    },
+    "psi1_clauses": {
+      "auxiliary": false,
+      "key": "psi1_clauses",
+      "note": "",
+      "ratio": null,
+      "raw": "54",
+      "tex": "54",
+      "word": "fifty-four"
+    },
+    "psi1_vars": {
+      "auxiliary": false,
+      "key": "psi1_vars",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "psi4_t": {
+      "auxiliary": false,
+      "key": "psi4_t",
+      "note": "",
+      "ratio": null,
+      "raw": "386",
+      "tex": "386",
+      "word": "three hundred eighty-six"
+    },
+    "psi5_t": {
+      "auxiliary": false,
+      "key": "psi5_t",
+      "note": "",
+      "ratio": null,
+      "raw": "2367",
+      "tex": "2367",
+      "word": "two thousand three hundred sixty-seven"
+    },
+    "r4_j2_cap": {
+      "auxiliary": false,
+      "key": "r4_j2_cap",
+      "note": "",
+      "ratio": null,
+      "raw": "384",
+      "tex": "384",
+      "word": "three hundred eighty-four"
+    },
+    "r5_j2_cap": {
+      "auxiliary": false,
+      "key": "r5_j2_cap",
+      "note": "",
+      "ratio": null,
+      "raw": "2365",
+      "tex": "2365",
+      "word": "two thousand three hundred sixty-five"
+    },
+    "ramp_lb_7_num": {
+      "auxiliary": false,
+      "key": "ramp_lb_7_num",
+      "note": "",
+      "ratio": null,
+      "raw": "477236",
+      "tex": "477{,}236",
+      "word": "four hundred seventy-seven thousand two hundred thirty-six"
+    },
+    "raw_ramp_7_num": {
+      "auxiliary": false,
+      "key": "raw_ramp_7_num",
+      "note": "",
+      "ratio": null,
+      "raw": "527152",
+      "tex": "527{,}152",
+      "word": "five hundred twenty-seven thousand one hundred fifty-two"
+    },
+    "rev_slice_42_a": {
+      "auxiliary": false,
+      "key": "rev_slice_42_a",
+      "note": "",
+      "ratio": null,
+      "raw": "75",
+      "tex": "75",
+      "word": "seventy-five"
+    },
+    "rev_slice_42_sum": {
+      "auxiliary": false,
+      "key": "rev_slice_42_sum",
+      "note": "",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "rup1_clauses": {
+      "auxiliary": false,
+      "key": "rup1_clauses",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "slice_cap_4": {
+      "auxiliary": false,
+      "key": "slice_cap_4",
+      "note": "",
+      "ratio": null,
+      "raw": "390",
+      "tex": "390",
+      "word": "three hundred ninety"
+    },
+    "slice_cap_5": {
+      "auxiliary": false,
+      "key": "slice_cap_5",
+      "note": "",
+      "ratio": null,
+      "raw": "2359",
+      "tex": "2359",
+      "word": "two thousand three hundred fifty-nine"
+    },
+    "slice_num_4": {
+      "auxiliary": false,
+      "key": "slice_num_4",
+      "note": "",
+      "ratio": null,
+      "raw": "3120",
+      "tex": "3120",
+      "word": "three thousand one hundred twenty"
+    },
+    "slice_num_5": {
+      "auxiliary": false,
+      "key": "slice_num_5",
+      "note": "",
+      "ratio": null,
+      "raw": "23595",
+      "tex": "23{,}595",
+      "word": "twenty-three thousand five hundred ninety-five"
+    },
+    "sub_bound_7_num": {
+      "auxiliary": false,
+      "key": "sub_bound_7_num",
+      "note": "",
+      "ratio": null,
+      "raw": "49916",
+      "tex": "49{,}916",
+      "word": "forty-nine thousand nine hundred sixteen"
+    },
+    "z5_card": {
+      "auxiliary": false,
+      "key": "z5_card",
+      "note": "",
+      "ratio": null,
+      "raw": "728",
+      "tex": "728",
+      "word": "seven hundred twenty-eight"
+    },
+    "z7_card": {
+      "auxiliary": false,
+      "key": "z7_card",
+      "note": "",
+      "ratio": null,
+      "raw": "21318",
+      "tex": "21{,}318",
+      "word": "twenty-one thousand three hundred eighteen"
+    },
+    "z7_s5_bound": {
+      "auxiliary": false,
+      "key": "z7_s5_bound",
+      "note": "",
+      "ratio": null,
+      "raw": "7280",
+      "tex": "7280",
+      "word": "seven thousand two hundred eighty"
+    }
+  }
+}

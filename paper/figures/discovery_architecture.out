@@ -1,0 +1,9 @@
+discovery_architecture.png 7.0in x 3.6in at 300 DPI, min font 8pt, bottom_margin=13/200
+rows: 7 (invariants PASS)
+  Lean kernel | Thms 1–2, unconditional
+  Lean kernel | Thm 3, unconditional
+  Lean kernel | Thms 4–6, unconditional
+  Lean kernel | Thms 7–9 and 12
+  Lean kernel | Thms 10–11
+  Lean kernel | Thms 13–14
+  Unsettled | Conjecture 15, open

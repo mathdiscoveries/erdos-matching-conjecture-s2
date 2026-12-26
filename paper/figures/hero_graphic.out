@@ -1,0 +1,4 @@
+hero_graphic.png 6.51in x 1.56in at 300 DPI, AR=217/52 (4.17:1), min font 8pt
+invariants: exact panel separation + integer/rational checks PASS
+max{2002, C(n,5)-C(n-2,5)}: {14: 2002, 15: 2002, 16: 2366, 17: 3185, 18: 4200, 19: 5440, 20: 6936, 21: 8721, 22: 10830}
+|H_{r,2}| - |A_3(3r+1,r)|: {8: 3653, 9: 43246, 10: 347244, 11: 2473956, 12: 16751796}
