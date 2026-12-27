@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""Hermetic zero-float replay of every constant, certificate, table, and Lean
-receipt count for the s = 2 Erdos Matching Conjecture manuscript.
+"""Hermetic zero-float recomputation for the s = 2 Erdos Matching Conjecture
+manuscript: the constants and table values it emits, the two small board duals
+(`dualCertR2`, `dualCertR3`), the rank-one RUP proof (`rupProofEMC1`) and the
+Lean receipt counts. The 13 scaled LP dual certificates for r = 4 and r = 5 are
+only counted by name here; the Lean kernel checks them.
 
 Reads strictly from staged files under `inputs/lean/` with zero read access
 to any `.tex`, `.pdf`, `paper.toml`, or `claims.toml` file.

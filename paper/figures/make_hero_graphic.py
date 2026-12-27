@@ -109,7 +109,7 @@ def draw_frontier(ax):
     ax.axis('off')
     panel_title(ax, 'Diagonal n = 3r + 1')
     rows = [(NAVY, 'white', 'J ≤ 1', 'closed, Thm 7'),
-            (PANEL, MUTED, '2 ≤ J ≤ r − 3', 'open'),
+            (PANEL, MUTED, '2 ≤ J ≤ r − 3', 'unproved here\nfor r ≥ 6'),
             (NAVY, 'white', 'J ≥ r − 2', 'closed, r ≥ 5')]
     for k, (face, ink, tag, text) in enumerate(rows):
         y = 0.78 - 0.30 * k

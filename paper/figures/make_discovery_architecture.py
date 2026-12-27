@@ -34,7 +34,7 @@ ROWS = [
      'double count over ordered partitions\nof [3r] into three r-sets',
      ('Lean kernel', NAVY, 'white'),
      'Thm 3, unconditional'),
-    ('1 ≤ r ≤ 5 for all n ≥ 3r − 1;\nunique 2-stars: r = 2 (n ≥ 7),\nr = 3 (n ≥ 10), r = 5 (n ≥ 16)',
+    ('1 ≤ r ≤ 5 for all n ≥ 3r − 1;\nunique 2-stars: r = 2 (n ≥ 7),\nr = 3 (n ≥ 10)',
      'integer dual certificates on the\n[3r]-board; complementary slackness',
      ('Lean kernel', NAVY, 'white'),
      'Thms 4–6, unconditional'),

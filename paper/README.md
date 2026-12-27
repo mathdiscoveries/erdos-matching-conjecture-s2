@@ -4,7 +4,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic zero-float replay of every constant, certificate, table, and Lean receipt count for the s = 2 Erdos Matching Conjecture manuscript. | Sections 1, 4, 7 | 2 s |
+| `paper/compute.py` | Hermetic zero-float recomputation for the s = 2 Erdos Matching Conjecture manuscript: the constants and table values it emits, the two small board duals (`dualCertR2`, `dualCertR3`), the rank-one RUP proof (`rupProofEMC1`) and the Lean receipt counts. | Sections 1, 4, 7 | 2 s |
 | `paper/figures/make_discovery_architecture.py` | Figure 1: what was found, how it was found, and how each part is proved. | not named in the text | 2 s |
 | `paper/figures/make_hero_graphic.py` | Page-1 hero banner: four horizontal panels at 1:1 print scale. | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
@@ -18,7 +18,7 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
 They need Python 3 and matplotlib.
 
-These files belong to the edition 2026-12-21-v8 of the paper.
+These files belong to the edition 2026-12-26-v9 of the paper.
 
 ## Checksums
 
