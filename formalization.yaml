@@ -260,6 +260,15 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Repository README consulted (companion manuscript unavailable). Background degree-4 projected quadratic majorant certificate."
+  - title: "The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6"
+    authors:
+      - "D.-A. Bence-Muk"
+    id: "https://arxiv.org/abs/2612.17085"
+    type: paper
+    location: "arXiv:2612.17085 (2026, unrefereed)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv metadata and abstract consulted (full text unread). Reports the s = 2 case for r = 4, 5 and 6 and all n >= 3r - 1."
 
 related_formalizations:
   - id: "https://github.com/aconsciousfractal/Four-Uniform-Erdos-Matching-Conjecture"
